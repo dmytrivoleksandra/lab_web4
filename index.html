@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab4</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+    <header>
+        <div class="header-info">
+            <h1>Функції в JavaScript</h1>
+            <p>оголошення, виклик, параметри </p>
+        </div>
+        <div id="student-display">Гість</div>
+    </header>
+
+    <main>
+        <section id="auth-screen" class="screen active">
+            <h2>Реєстрація студента</h2>
+            <form id="auth-form">
+                <div class="form-group">
+                    <label for="student-name">ПІБ Студента:</label>
+                    <input type="text" id="student-name" placeholder="Іванов Іван Іванович">
+                    <span class="error-msg" id="name-error">Введіть ПІБ</span>
+                </div>
+                <div class="form-group">
+                    <label for="student-group">Група:</label>
+                    <input type="text" id="student-group" placeholder="ТР-42">
+                    <span class="error-msg" id="group-error">Введіть групу</span>
+                </div>
+                <button type="submit">Розпочати роботу</button>
+            </form>
+        </section>
+
+        <section id="level-screen" class="screen">
+            <h2>Оберіть рівень складності</h2>
+            <p>Тест містить 10 запитань.</p>
+            <div class="level-buttons">
+                <button onclick="quizApp.startLevel('easy')">Початковий</button>
+                <button onclick="quizApp.startLevel('medium')">Середній</button>
+                <button onclick="quizApp.startLevel('hard')">Складний</button>
+            </div>
+            <div id="last-result" class="history-info"></div>
+        </section>
+
+        <section id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <span id="quiz-progress">Питання 1/10</span>
+            </div>
+            <form id="quiz-form">
+                <div id="questions-container">
+                    </div>
+                <button type="button" id="submit-quiz-btn" class="full-width-btn">Завершити тест</button>
+            </form>
+        </section>
+
+        <section id="result-screen" class="screen">
+            <div class="result-box">
+                <h2>Результат тестування</h2>
+                <div class="score-circle" id="final-score">0</div>
+                <p id="result-message"></p>
+                <button onclick="location.reload()" class="secondary">Пройти ще раз</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Кафедра інформаційних технологій. Інтерактивний тест JS.
+    </footer>
+
+    <script src="js/script.js" defer></script>
+    
+</body>
+</html>

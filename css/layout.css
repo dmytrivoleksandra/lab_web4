@@ -1,0 +1,41 @@
+/* Header */
+header {
+    background-color: var(--dark);
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-info h1 { font-size: 1.2rem; margin: 0; }
+.header-info p { margin: 5px 0 0; font-size: 0.9rem; opacity: 0.8; }
+#student-display { text-align: right; font-weight: bold; color: var(--success); }
+
+/* Main Container */
+main {
+    flex: 1;
+    max-width: 800px;
+    margin: 2rem auto;
+    width: 90%;
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: var(--light);
+    color: #7f8c8d;
+    font-size: 0.8rem;
+}
+
+/* Animations */
+.screen { display: none; animation: fadeIn 0.5s; }
+.screen.active { display: block; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
